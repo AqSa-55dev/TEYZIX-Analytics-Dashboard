@@ -19,7 +19,7 @@ Built as part of the **TEYZIX CORE Internship Program**, Task ID: **FE-1**, Doma
 | | |
 |---|---|
 | 🌐 **Live Demo** | [teyzix-analytics-dashboard.vercel.app](https://teyzix-analytics-dashboard.vercel.app) |
-| 💻 **GitHub Repo** | [github.com/yourusername/TEYZIX-Task-5-Analytics-Dashboard](https://github.com/AqSa-55dev/TEYZIX-Analytics-Dashboard.git) |
+| 💻 **GitHub Repo** | [github.com/AqSa-55dev/TEYZIX-Analytics-Dashboard](https://github.com/AqSa-55dev/TEYZIX-Analytics-Dashboard) |
 
 
 
@@ -144,10 +144,10 @@ App
 
 ```bash
 # 1. Clone the repository
-git clone https://github.com/yourusername/TEYZIX-Task-5-Analytics-Dashboard.git
+git clone https://github.com/AqSa-55dev/TEYZIX-Analytics-Dashboard.git
 
 # 2. Navigate into the project folder
-cd TEYZIX-Task-5-Analytics-Dashboard
+cd TEYZIX-Analytics-Dashboard
 
 # 3. Install dependencies
 npm install
@@ -191,14 +191,6 @@ npm run preview
 > Screenshot of Lighthouse report with 85+ score:
 
 ![Lighthouse Score](./public/lighthouse.png)
-
-
-
-**How to get your Lighthouse score:**
-1. Open the live deployed link in Chrome
-2. Right-click → Inspect → Lighthouse tab
-3. Click "Analyze page load"
-4. Screenshot the result and save as `public/lighthouse.png`
 
 ---
 
